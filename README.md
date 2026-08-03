@@ -8,6 +8,7 @@
 | [0011-container-with-most-water](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0015-3sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0048-rotate-image](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0057-insert-interval/) | Medium |
@@ -111,11 +112,13 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0048-rotate-image/) | Medium |
 | [0189-rotate-array](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0268-missing-number/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0048-rotate-image/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0073-set-matrix-zeroes/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
