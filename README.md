@@ -169,4 +169,8 @@
 | [0424-longest-repeating-character-replacement](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0567-permutation-in-string/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0182-duplicate-emails](https://github.com/Nikita-Patil5/LeetcodeSolutions/tree/main/0182-duplicate-emails/) | Easy |
 <!---LeetCode Topics End-->
